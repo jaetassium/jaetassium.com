@@ -1,4 +1,13 @@
 .grid-container {
     display: grid;
-    grid-template-columns: 600px 600px 600px
+    grid-template-columns: 500px 500px 500px
+}
+
+.item {
+    padding: 2em;
+    background-color: white;
+    color: lightgrey;
+    text-align: center;
+    border-radius: 8px;
+    font-size: 2rem;
 }
