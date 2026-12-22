@@ -41,19 +41,24 @@ body {
     font-size: 20px;
 }
 
-#port {
+#portver {
     padding: 10px 10px;
     height: 400px;
+}
+
+#porthor {
+    padding: 10px 10px;
+    height: 200px;
 }
 
 /* Footer */
 
 footer {
-    display: block;
     text-align: center;
-    padding: 3px;
+    padding: 10px;
     background-color: #d0d2b2;
-}
+    font-size: 12px;
+    }
 
 #footerimg {
     padding: 20px 20px;
