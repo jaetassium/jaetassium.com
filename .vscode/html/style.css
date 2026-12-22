@@ -7,7 +7,7 @@
 
 .topnav a {
     float: center;
-    color: #182306;
+    color: #282303;
     text-align: center;
     text-decoration: none;
     padding: 10px 20px;
@@ -18,7 +18,7 @@
 
 .topnav a:hover {
     background-color:#d0d2b2;
-    color: #182306;
+    color: #282303;
 }
 
 /* Main Site */
@@ -29,26 +29,28 @@ h1 {
     font-variant: small-caps;
     text-align: center;
     margin-top: 1px;
-    margin-bottom: 2px;
-    color: #182306;
+    margin-bottom: 1px;
+    color: #282303;
     padding: 20px 20px;
 }
 
 body {
-    background-color: #eff0e5;
-    color: #182306;
+    background-color: #f2f3e7;
+    color: #282303;
     font-family: 'Trebuchet MS';
     font-size: 20px;
 }
 
-#portver {
-    padding: 10px 10px;
-    height: 400px;
-}
-
-#porthor {
-    padding: 10px 10px;
-    height: 200px;
+.maincontainer {
+    text-align: center;
+    #portver {
+    height: 300px;
+    margin: 5px;
+    }
+    #porthor {
+    height: 300px;
+    margin: 5px;
+    }
 }
 
 /* Footer */
