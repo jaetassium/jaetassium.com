@@ -1,7 +1,4 @@
 /* Navigation Bar*/
-.topnav {
-    background-color: #eef3e5
-}
 
 .topnav a {
     float: left;
@@ -25,6 +22,6 @@ h1 {
 }
 
 body {
-    background-color: #eef3e5;
+    background-color: ##F5F5F5;
     color: darkgreen;
 }
