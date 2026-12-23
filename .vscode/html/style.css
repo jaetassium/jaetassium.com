@@ -1,8 +1,17 @@
 /* Navigation Bar*/
 
+.namebar {
+    cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
+}
+
+.namebar a {
+    cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
+}
+
 .topnav {
     text-align: center;
     padding: 5px;
+    cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
 }
 
 .topnav a {
@@ -14,6 +23,7 @@
     font-size: 30px;
     font-family: 'Trebuchet MS';
     font-variant: small-caps;
+    cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
 }
 
 .topnav a:hover {
@@ -43,7 +53,7 @@ body {
     color: #282303;
     font-family: 'Trebuchet MS';
     font-size: 20px;
-    cursor: url('https://i.postimg.cc/SNbZH6B5/customcursor.png'), url('https://i.postimg.cc/SNbZH6B5/customcursor.png'), url('https://i.postimg.cc/SNbZH6B5/customcursor.png'), auto;
+    cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
 }
 
 .maincontainer {
