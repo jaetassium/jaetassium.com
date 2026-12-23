@@ -56,19 +56,6 @@ body {
     cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
 }
 
-.maincontainer {
-    text-align: center;
-    margin-top: 20px;
-    #portver {
-    height: 300px;
-    margin: 5px;
-    }
-    #porthor {
-    height: 300px;
-    margin: 5px;
-    }
-}
-
 .about {
     display: flex;
     align-items: center;
@@ -76,6 +63,10 @@ body {
     color: #282303;
     padding: 20px 20px;
     line-height: 30px;
+}
+
+#aboutimg {
+    margin-left: 40px;
 }
 
 .column {
@@ -86,10 +77,6 @@ body {
     max-width: 700px;
 }
 
-#aboutimg {
-    margin-left: 40px;
-}
-
 #polaroidimg {
     flex: 0 0 auto;
     margin-top: 0;
@@ -97,6 +84,24 @@ body {
     min-width: 400px;
     max-width: 700px;
 }
+
+/* Portfolio images */
+
+.maincontainer {
+    text-align: center;
+    margin-top: 20px;
+}
+
+#portver {
+    height: 300px;
+    margin: 5px;
+    }
+
+#porthor {
+    height: 300px;
+    margin: 5px;
+    }
+
 /* Footer */
 
 footer {
