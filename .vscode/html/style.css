@@ -34,15 +34,21 @@ h1 {
     padding: 20px 20px;
 }
 
+br {
+    height: 10px;
+}
+
 body {
     background-color: #f2f3e7;
     color: #282303;
     font-family: 'Trebuchet MS';
     font-size: 20px;
+    cursor: url('https://i.postimg.cc/SNbZH6B5/customcursor.png'), url('https://i.postimg.cc/SNbZH6B5/customcursor.png'), url('https://i.postimg.cc/SNbZH6B5/customcursor.png'), auto;
 }
 
 .maincontainer {
     text-align: center;
+    margin-top: 20px;
     #portver {
     height: 300px;
     margin: 5px;
@@ -53,16 +59,38 @@ body {
     }
 }
 
+.about {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: #282303;
+    padding: 20px 20px;
+    line-height: 30px;
+}
+
+.column {
+    flex: 0 0 auto;
+    padding: 20px;
+    margin: 5px;
+    min-width: 400px;
+    max-width: 700px;
+}
+
+#aboutimg {
+    margin-left: 40px;
+}
+
 /* Footer */
 
 footer {
     text-align: center;
+    margin: 10px;
     padding: 10px;
     background-color: #d0d2b2;
     font-size: 12px;
     }
 
 #footerimg {
-    padding: 20px 20px;
+    margin: 20px;
     height: 75px;
 }
