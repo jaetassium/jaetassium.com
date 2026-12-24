@@ -92,13 +92,12 @@ body {
    position: relative;
    margin: 5px;
    width: 533.33px;
+   float: left;
 }
-
     .image {
         display: block;
         height: 300px;
     }
-
 .overlay {
    position: absolute;
    top: 0;
@@ -109,13 +108,11 @@ body {
    transition: .1s ease;
    background-color: #969a61;
 }
-
     .container:hover .overlay {
         opacity: 1;
         height: 100%;
         width: 100%;
         }
-
 .overlay-text {
    color: white;
    font-size: 12px;
@@ -127,6 +124,80 @@ body {
    transform: translate(-50%, -50%);
    text-align: center;
 }
+
+.container2 {
+   position: relative;
+   margin: 5px;
+   width: 237px;
+   float: left;
+}
+    .image2 {
+        display: block;
+        height: 300px;
+    }
+    .overlay2 {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        opacity: 0;
+        transition: .1s ease;
+        background-color: #969a61;
+    }
+    .container2:hover .overlay2 {
+        opacity: 1;
+        height: 100%;
+        width: 100%;
+        }
+    .overlay2-text {
+        color: white;
+        font-size: 12px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        -webkit-transform: translate(-50%, -50%);
+        -ms-transform: translate(-50%, -50%);
+        transform: translate(-50%, -50%);
+        text-align: center;    
+    }
+
+.container3 {
+   position: relative;
+   margin: 5px;
+   width: 300px;
+   float: left;
+}
+    .image3 {
+        display: block;
+        height: 300px;
+    }
+    .overlay3 {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        opacity: 0;
+        transition: .1s ease;
+        background-color: #969a61;
+    }
+    .container3:hover .overlay3 {
+        opacity: 1;
+        height: 100%;
+        width: 100%;
+        }
+    .overlay3-text {
+        color: white;
+        font-size: 12px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        -webkit-transform: translate(-50%, -50%);
+        -ms-transform: translate(-50%, -50%);
+        transform: translate(-50%, -50%);
+        text-align: center;    
+    }
 
 /* Footer */
 .footer {
