@@ -1,19 +1,15 @@
 
-/* Navigation Bar*/
-
+/* Navigation Bar/Name Bar*/
 .namebar {
     cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
 }
-
 .namebar a {
     cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
 }
-
 .topnav {
     text-align: center;
     cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
 }
-
 .topnav a {
     float: center;
     color: #282303;
@@ -25,14 +21,12 @@
     font-variant: small-caps;
     cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
 }
-
 .topnav a:hover {
     background-color:#d0d2b2;
     color: #282303;
 }
 
 /* Main Site */
-
 h1 {
     font-family: 'courier new';
     font-size: 64px;
@@ -43,19 +37,17 @@ h1 {
     color: #282303;
     padding: 20px 20px;
 }
-
 br {
     height: 10px;
 }
-
 body {
+    margin: 0;
     background-color: #f2f3e7;
     color: #282303;
     font-family: 'Trebuchet MS';
     font-size: 20px;
     cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
 }
-
 .about {
     display: flex;
     align-items: center;
@@ -64,11 +56,9 @@ body {
     padding: 20px 20px;
     line-height: 30px;
 }
-
 #aboutimg {
     margin-left: 40px;
 }
-
 .column {
     flex: 0 0 auto;
     padding: 20px;
@@ -76,7 +66,6 @@ body {
     min-width: 400px;
     max-width: 700px;
 }
-
 #polaroidimg {
     flex: 0 0 auto;
     margin-top: 0;
@@ -90,28 +79,63 @@ body {
 .maincontainer {
     text-align: center;
     margin-top: 20px;
+
+}
+    #portgrid {
+        height: 300px;
+        margin: 5px;
 }
 
-#portver {
-    height: 300px;
-    margin: 5px;
+/* testing */
+
+.container {
+   position: relative;
+   margin: 5px;
+   width: 533.33px;
+}
+
+    .image {
+        display: block;
+        height: 300px;
     }
 
-#porthor {
-    height: 300px;
-    margin: 5px;
-    }
+.overlay {
+   position: absolute;
+   top: 0;
+   bottom: 0;
+   left: 0;
+   right: 0;
+   opacity: 0;
+   transition: .1s ease;
+   background-color: #969a61;
+}
+
+    .container:hover .overlay {
+        opacity: 1;
+        height: 100%;
+        width: 100%;
+        }
+
+.overlay-text {
+   color: white;
+   font-size: 12px;
+   position: absolute;
+   top: 50%;
+   left: 50%;
+   -webkit-transform: translate(-50%, -50%);
+   -ms-transform: translate(-50%, -50%);
+   transform: translate(-50%, -50%);
+   text-align: center;
+}
 
 /* Footer */
-
-footer {
-    text-align: center;
-    margin: 10px;
+.footer {
     padding: 10px;
+    margin-bottom: 0px;
+    text-align: center;
     background-color: #d0d2b2;
     font-size: 12px;
-    }
-
+}
 #footerimg {
     margin: 20px;
     height: 75px;
