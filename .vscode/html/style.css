@@ -847,8 +847,16 @@ body {
 }
 
 .largerimg-text {
-    color: #282303;
+    display: block;
+    justify-content: center;
+    align-items: center;
     text-align: center;
+    flex-wrap: wrap;
+    color: #282303;
+    padding-left: 555px;
+    padding-right: 555px;
+    line-height: 24px;
+    font-size: 14px;
 }
 
 /* Footer */
