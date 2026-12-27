@@ -95,6 +95,9 @@ body {
             transition: .1s ease;
             background-color: #969a61;
         }
+    .container a:hover {
+        cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
+    }
         .container:hover .overlay {
             opacity: 0.9;
             height: 100%;
@@ -121,6 +124,9 @@ body {
             display: block;
             height: 300px;
         }
+        .container2 a:hover {
+        cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
+    }
         .overlay2 {
             position: absolute;
             top: 0;
@@ -157,6 +163,9 @@ body {
             display: block;
             height: 300px;
         }
+        .container3 a:hover {
+        cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
+    }
         .overlay3 {
             position: absolute;
             top: 0;
@@ -193,6 +202,9 @@ body {
             display: block;
             height: 300px;
         }
+        .container4 a:hover {
+        cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
+    }
         .overlay4 {
             position: absolute;
             top: 0;
@@ -229,6 +241,9 @@ body {
             display: block;
             height: 300px;
         }
+        .container5 a:hover {
+        cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
+    }
         .overlay5 {
             position: absolute;
             top: 0;
@@ -265,6 +280,9 @@ body {
             display: block;
             height: 300px;
         }
+        .container6 a:hover {
+        cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
+    }
         .overlay6 {
             position: absolute;
             top: 0;
@@ -301,6 +319,9 @@ body {
             display: block;
             height: 300px;
         }
+        .container7 a:hover {
+        cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
+    }
         .overlay7 {
             position: absolute;
             top: 0;
@@ -337,6 +358,9 @@ body {
             display: block;
             height: 300px;
         }
+        .container8 a:hover {
+        cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
+    }
         .overlay8 {
             position: absolute;
             top: 0;
@@ -373,6 +397,9 @@ body {
                 display: block;
                 height: 300px;
             }
+            .container9 a:hover {
+        cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
+    }
             .overlay9 {
                 position: absolute;
                 top: 0;
@@ -409,6 +436,9 @@ body {
                 display: block;
                 height: 300px;
             }
+            .container10 a:hover {
+        cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
+    }
             .overlay10 {
                 position: absolute;
                 top: 0;
@@ -445,6 +475,9 @@ body {
                 display: block;
                 height: 300px;
             }
+            .container11 a:hover {
+        cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
+    }
             .overlay11 {
                 position: absolute;
                 top: 0;
@@ -481,6 +514,9 @@ body {
                 display: block;
                 height: 300px;
             }
+            .container12 a:hover {
+        cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
+    }
             .overlay12 {
                 position: absolute;
                 top: 0;
@@ -517,6 +553,9 @@ body {
                 display: block;
                 height: 300px;
             }
+            .container13 a:hover {
+        cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
+    }
             .overlay13 {
                 position: absolute;
                 top: 0;
@@ -553,6 +592,9 @@ body {
                 display: block;
                 height: 300px;
             }
+            .container14 a:hover {
+        cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
+    }
             .overlay14 {
                 position: absolute;
                 top: 0;
@@ -589,6 +631,9 @@ body {
             display: block;
             height: 300px;
         }
+        .container15 a:hover {
+        cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
+    }
         .overlay15 {
             position: absolute;
             top: 0;
@@ -625,6 +670,9 @@ body {
             display: block;
             height: 300px;
         }
+        .container16 a:hover {
+        cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
+    }
         .overlay16 {
             position: absolute;
             top: 0;
@@ -662,6 +710,9 @@ body {
             display: block;
             height: 300px;
         }
+        .container17 a:hover {
+        cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
+    }
         .overlay17 {
             position: absolute;
             top: 0;
@@ -699,6 +750,9 @@ body {
             display: block;
             height: 300px;
         }
+        .container18 a:hover {
+        cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
+    }
         .overlay18 {
             position: absolute;
             top: 0;
@@ -736,6 +790,9 @@ body {
             display: block;
             height: 300px;
         }
+        .container19 a:hover {
+        cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
+    }
         .overlay19 {
             position: absolute;
             top: 0;
@@ -773,6 +830,9 @@ body {
             display: block;
             height: 300px;
         }
+        .container20 a:hover {
+        cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
+    }
         .overlay20 {
             position: absolute;
             top: 0;
@@ -810,6 +870,9 @@ body {
             display: block;
             height: 300px;
         }
+        .container21 a:hover {
+        cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
+    }
         .overlay21 {
             position: absolute;
             top: 0;
@@ -855,7 +918,7 @@ body {
     color: #282303;
     padding-left: 555px;
     padding-right: 555px;
-    line-height: 24px;
+    line-height: 20px;
     font-size: 14px;
 }
 
