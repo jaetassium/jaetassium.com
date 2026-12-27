@@ -78,25 +78,22 @@ body {
         position: relative;
         text-align: center;
         margin: 5px;
-        width: 533.33px;
+        width: 533.3px;
         float: left;
             }
         .image {
             display: block;
             height: 300px;
-            margin-left: auto;
-            margin-right: auto;
-            max-width: auto;
         }
         .overlay {
-        position: absolute;
-        top: 0;
-        bottom: 0;
-        left: 0;
-        right: 0;
-        opacity: 0;
-        transition: .1s ease;
-        background-color: #969a61;
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            opacity: 0;
+            transition: .1s ease;
+            background-color: #969a61;
         }
         .container:hover .overlay {
             opacity: 0.9;
@@ -618,6 +615,227 @@ body {
                 transform: translate(-50%, -50%);
                 text-align: center;    
             }
+    .container16 {
+    position: relative;
+    margin: 5px;
+    width: 450px;
+    float: left;
+    }
+        .image16 {
+            display: block;
+            height: 300px;
+        }
+        .overlay16 {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            opacity: 0;
+            transition: .1s ease;
+            background-color: #969a61;
+        }
+        .container16:hover .overlay16 {
+            opacity: 0.9;
+            height: 100%;
+            width: 100%;
+            }
+            .overlay16-text {
+                color: white;
+                font-size: 20px;
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                -webkit-transform: translate(-50%, -50%);
+                -ms-transform: translate(-50%, -50%);
+                transform: translate(-50%, -50%);
+                text-align: center;    
+            }
+    .container17 {
+        position: relative;
+        text-align: center;
+        margin: 5px;
+        width: 201.64px;
+        float: left;
+            }
+        .image17 {
+            display: block;
+            height: 300px;
+        }
+        .overlay17 {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            opacity: 0;
+            transition: .1s ease;
+            background-color: #969a61;
+        }
+        .container17:hover .overlay17 {
+            opacity: 0.9;
+            height: 100%;
+            width: 100%;
+            }
+                .overlay17-text {
+                color: white;
+                font-size: 20px;
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                -webkit-transform: translate(-50%, -50%);
+                -ms-transform: translate(-50%, -50%);
+                transform: translate(-50%, -50%);
+                text-align: center;
+                }
+    .container18 {
+        position: relative;
+        text-align: center;
+        margin: 5px;
+        width: 388.24px;
+        float: left;
+            }
+        .image18 {
+            display: block;
+            height: 300px;
+        }
+        .overlay18 {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            opacity: 0;
+            transition: .1s ease;
+            background-color: #969a61;
+        }
+        .container18:hover .overlay18 {
+            opacity: 0.9;
+            height: 100%;
+            width: 100%;
+            }
+                .overlay18-text {
+                color: white;
+                font-size: 20px;
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                -webkit-transform: translate(-50%, -50%);
+                -ms-transform: translate(-50%, -50%);
+                transform: translate(-50%, -50%);
+                text-align: center;
+                }
+    .container19 {
+        position: relative;
+        text-align: center;
+        margin: 5px;
+        width: 221.8px;
+        float: left;
+            }
+        .image19 {
+            display: block;
+            height: 300px;
+        }
+        .overlay19 {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            opacity: 0;
+            transition: .1s ease;
+            background-color: #969a61;
+        }
+        .container19:hover .overlay19 {
+            opacity: 0.9;
+            height: 100%;
+            width: 100%;
+            }
+                .overlay19-text {
+                color: white;
+                font-size: 20px;
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                -webkit-transform: translate(-50%, -50%);
+                -ms-transform: translate(-50%, -50%);
+                transform: translate(-50%, -50%);
+                text-align: center;
+                }
+    .container20 {
+        position: relative;
+        text-align: center;
+        margin: 5px;
+        width: 286.9px;
+        float: left;
+            }
+        .image20 {
+            display: block;
+            height: 300px;
+        }
+        .overlay20 {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            opacity: 0;
+            transition: .1s ease;
+            background-color: #969a61;
+        }
+        .container20:hover .overlay20 {
+            opacity: 0.9;
+            height: 100%;
+            width: 100%;
+            }
+                .overlay20-text {
+                color: white;
+                font-size: 20px;
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                -webkit-transform: translate(-50%, -50%);
+                -ms-transform: translate(-50%, -50%);
+                transform: translate(-50%, -50%);
+                text-align: center;
+                }
+    .container21 {
+        position: relative;
+        text-align: center;
+        margin: 5px;
+        width: 428px;
+        float: left;
+            }
+        .image21 {
+            display: block;
+            height: 300px;
+        }
+        .overlay21 {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            opacity: 0;
+            transition: .1s ease;
+            background-color: #969a61;
+        }
+        .container21:hover .overlay21 {
+            opacity: 0.9;
+            height: 100%;
+            width: 100%;
+            }
+                .overlay21-text {
+                color: white;
+                font-size: 20px;
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                -webkit-transform: translate(-50%, -50%);
+                -ms-transform: translate(-50%, -50%);
+                transform: translate(-50%, -50%);
+                text-align: center;
+                }
 }
 
 /* Footer */
