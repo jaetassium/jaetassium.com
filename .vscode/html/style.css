@@ -836,6 +836,19 @@ body {
                 transform: translate(-50%, -50%);
                 text-align: center;
                 }
+    #largerimg {
+        width: 800px;
+        margin: 5px;
+    }
+    #largerimgver {
+        height: 800px;
+        margin: 5px;
+    }
+}
+
+.largerimg-text {
+    color: #897f41;
+    text-align: center;
 }
 
 /* Footer */
