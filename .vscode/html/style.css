@@ -65,6 +65,22 @@ body {
     max-width: 700px;
 }
 
+a:link {
+    color: #282303;
+}
+a:visited {
+    color: #282303;
+}
+
+a:hover {
+    color: #282303;
+}
+
+a:active {
+    color: #282303;
+}
+
+
 /* Portfolio images */
 
 .maincontainer {
