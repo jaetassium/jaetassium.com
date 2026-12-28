@@ -899,6 +899,46 @@ body {
                 transform: translate(-50%, -50%);
                 text-align: center;
                 }
+    .container22 {
+        position: relative;
+        text-align: center;
+        margin: 5px;
+        width: 343.63px;
+        float: left;
+            }
+        .image22 {
+            display: block;
+            height: 300px;
+        }
+        .container22 a:hover {
+        cursor: url(https://i.postimg.cc/0rg20WjZ/cursor7.png), auto;
+    }
+        .overlay22 {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            opacity: 0;
+            transition: .1s ease;
+            background-color: #969a61;
+        }
+        .container22:hover .overlay22 {
+            opacity: 0.9;
+            height: 100%;
+            width: 100%;
+            }
+                .overlay22-text {
+                color: white;
+                font-size: 20px;
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                -webkit-transform: translate(-50%, -50%);
+                -ms-transform: translate(-50%, -50%);
+                transform: translate(-50%, -50%);
+                text-align: center;
+                }
     #largerimg {
         width: 800px;
         margin: 5px;
